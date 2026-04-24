@@ -1,0 +1,9 @@
+# Ignore the data folders that the Colab code extracts automatically
+train/
+test/
+
+# Ignore the downloaded zip file so it doesn't upload to GitHub
+fer2013.zip
+
+# Ignore local Jupyter cache files
+.ipynb_checkpoints/
